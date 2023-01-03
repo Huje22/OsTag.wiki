@@ -5,13 +5,13 @@ If you are using some nukkit fork check if the fork has a new movement system,
 
 What if it doesn't?
 
-set ``PowerNukkiX-movement-server`` to false
+set **PowerNukkiX-movement-server** to false
 
 
 
 What if it has?
 
-set ``PowerNukkiX-movement-server`` to true
+set **PowerNukkiX-movement-server** to true
 
 
 
@@ -29,16 +29,16 @@ Examples:
 
 If you are using powernukkitx change to server properties
 
-``server-authoritative-movement=client-auth``
+**server-authoritative-movement=client-auth**
 
 to
 
-``server-authoritative-movement=server-auth``
+**server-authoritative-movement=server-auth**
 
 or set (in plugin config)
 
-``PowerNukkiX-movement-server: false``
+**PowerNukkiX-movement-server: false**
 
 If you use PowerNukkit set
 
-``PowerNukkiX-movement-server: false``
+**PowerNukkiX-movement-server: false**
