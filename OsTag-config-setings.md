@@ -5,7 +5,7 @@ You have two modules to choose from, ostag and chat formatter
 Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
 
 ## ScoreTag
-If you want the player name not to be modified by ostag set ``ScoreTagOnly`` to ``true``
+If you want the player name not to be modified by ostag set ``ScoreTagOnly`` to ``true`` (don't reload the server!! only restart )
 
 ## Ostag
 ### Refreshing infromations
