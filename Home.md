@@ -1,3 +1,3 @@
 Welcome to the OsTag wiki!<br/>
 
-Test
+I'm just starting to create a wiki
