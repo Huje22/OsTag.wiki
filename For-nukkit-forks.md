@@ -20,8 +20,8 @@ What does it give me?
 if your fork has a new movement system, the plugin can record when player  using the keyboard or, for example, a game pad.
 
 
-
-
+### Regular Nukkit or Nukkit PME1
+if you use regular nukkit or nukkit pme1 , you don't need to set extra thread with ``movement-server``
 
 ### PowerNukkitX
 If you are using powernukkitx change in server properties
