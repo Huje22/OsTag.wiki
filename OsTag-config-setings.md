@@ -31,7 +31,7 @@ If you want players not to be able to type certain words this useful, but it con
 If you want players to be able to type every certain number of seconds, this may be useful to you, but this is also an experimental feature
 
 # Messages and informations
-here you set everything you like
+Here you set everything you like
 
 
 
