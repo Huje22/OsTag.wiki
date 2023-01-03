@@ -1,17 +1,17 @@
-
+# For Nukkit Forks
 If you are using some nukkit fork check if the fork has a new movement system,
 
 
 
 What if it doesn't?
 
-set **PowerNukkiX-movement-server** to false
+set ``movement-server`` to false
 
 
 
 What if it has?
 
-set **PowerNukkiX-movement-server** to true
+set ``movement-server`` to true
 
 
 
@@ -23,22 +23,21 @@ if your fork has a new movement system, the plugin can record when player  using
 
 
 
-Examples:
+### PowerNukkitX
+If you are using powernukkitx change in server properties
 
-
-
-If you are using powernukkitx change to server properties
-
-**server-authoritative-movement=client-auth**
+``server-authoritative-movement=client-auth``
 
 to
 
-**server-authoritative-movement=server-auth**
+``server-authoritative-movement=server-auth``
 
 or set (in plugin config)
 
-**PowerNukkiX-movement-server: false**
+``movement-server`` to false
 
+### PowerNukkit
 If you use PowerNukkit set
 
-**PowerNukkiX-movement-server: false**
+``movement-server`` to false
+
