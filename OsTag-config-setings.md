@@ -1,6 +1,12 @@
 # Modules
 You have two modules to choose from, ostag and chat formatter
 
+## Movement server
+Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
+
+## ScoreTag
+If you want the player name not to be modified by ostag set ``ScoreTagOnly`` to ``true``
+
 ## Ostag
 ### Refreshing infromations
 If you want the information above the player's head to update for more than 1 second, change the ``refresh-time`` to as many seconds as you need
