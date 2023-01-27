@@ -4,8 +4,8 @@ You have two modules to choose from, ostag and chat formatter
 ## Movement server
 Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
 
-## ScoreTag
-If you want the player name not to be modified by ostag set ``ScoreTagOnly`` to ``true`` (don't reload the server!! only restart )
+## ScoreTag and NameTag
+Enable what you want to be shown, you can choose whether the name tag or score tag can be both at once or one of them (don't reload the server!! only restart )
 
 ## Ostag
 ### Refreshing infromations
