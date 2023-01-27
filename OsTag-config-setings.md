@@ -5,7 +5,8 @@ You have two modules to choose from, ostag and chat formatter
 Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
 
 ## ScoreTag and NameTag
-Enable what you want to be shown, you can choose whether the name tag or score tag can be both at once or one of them (don't reload the server!! only restart )
+Enable what you want to be shown, you can choose whether the name tag or score tag can be both at once or one of them (don't reload the server!! only restart ) <\br>
+Scoretag is ``a-subtag`` and ``subtag``
 
 ## Ostag
 ### Refreshing infromations
