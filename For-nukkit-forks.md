@@ -15,7 +15,7 @@ You can check YouTube Video [(Click me)](https://www.youtube.com/watch?v=1TZh1Of
 
 
 ### Regular Nukkit or Nukkit PME1
-If you are using plain nukkit or nukkit pme1 , just set ``movement-server`` to ``true`` if it is not already done by default
+If you are using regular nukkit or nukkit pme1 , just set ``movement-server`` to ``true`` if it is not already done by default
 
 ### PowerNukkitX
 If you are using powernukkitx change in server properties
