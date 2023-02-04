@@ -4,11 +4,12 @@ You have two modules to choose from, ostag and chat formatter
 ## Movement server
 Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
 
-## ScoreTag and NameTag
+
+## Ostag
+### ScoreTag and NameTag
 Enable what you want to be shown, you can choose whether the name tag or score tag can be both at once or one of them (don't reload the server!! only restart ) <br/>
 Scoretag is ``a-subtag`` and ``subtag``
 
-## Ostag
 ### Refreshing infromations
 If you want the information above the player's head to update for more than 1 second, change the ``refresh-time`` to as many seconds as you need
 ### Advanced and Normal player
