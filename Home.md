@@ -11,5 +11,5 @@ if you want to know how particular things work see here [OsTag config setings](h
 ### Supported plugins
 If you are interested in what plugins we support, see [Supported plugins](https://github.com/IndianBartonka/OsTag/wiki/Supported-plugins) <br/>
 
-### How to be concributor
-If you wanna be concributor look this [Concributing](https://github.com/OpenPlugins-Minecraft/OsTag/wiki/Concributing) <br/>
+### How to be contributor
+If you wanna be contributor look this [Concributing](https://github.com/OpenPlugins-Minecraft/OsTag/wiki/Concributing) <br/>
