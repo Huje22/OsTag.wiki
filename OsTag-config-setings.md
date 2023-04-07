@@ -1,5 +1,10 @@
 # Modules
-You have two modules to choose from, ostag and chat formatter
+### OsTag and ChatFormatter
+Choose what you will use on the server
+### Disable 
+If you don't want to remove the plugin but you don't want it to work enable this option
+### Update checker 
+Choose whether a player with the `ostag.admin` permission should receive information about the new version when he joins the server
 
 ## Movement server
 Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
