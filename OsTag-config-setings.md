@@ -6,9 +6,12 @@ If you don't want to remove the plugin but you don't want it to work enable this
 ### Update checker 
 Choose whether a player with the `ostag.admin` permission should receive information about the new version when he joins the server
 
-## Movement server
-Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
+# Important notes
 
+### Movement server
+Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
+### Debug
+If you enable debug in the console you will see more messages, they are for developers to easily determine the cause of the plugin not working for the user
 
 ## Ostag
 ### ScoreTag and NameTag
