@@ -6,7 +6,8 @@ If you don't want to remove the plugin but you don't want it to work enable this
 ### Update checker 
 Choose whether a player with the `ostag.admin` permission should receive information about the new version when he joins the server
 ### AutoUpdate
-Download the latest version automatically if it possible
+Download the latest version automatically if it possible <br/>
+You can update the plugin manually using `/ostag update`
 
 # Important notes
 
