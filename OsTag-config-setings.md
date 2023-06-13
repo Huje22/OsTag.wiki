@@ -34,7 +34,7 @@ You can set the name of the world where the information above the player's head 
 (Placeholder api and Luck perms are supported)
 
 ### And (&) in chat
-If you want players to be able to use "and" (&) to write in color in chat set ``and-for-all`` to ``true``
+If you want players to be able to use "and" (&) to write in color in chat set ``And-for-all`` to ``true``
 ### Break Between Messages 
 If you want one line of break between messages, set ``break-between-messages.enable`` to ``true``. Example:<br/>
 ![image](https://user-images.githubusercontent.com/68228599/210433043-c71265f3-9862-4822-a000-860c22295ef7.png)
