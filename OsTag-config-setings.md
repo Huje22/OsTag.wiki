@@ -15,6 +15,8 @@ You can update the plugin manually using `/ostag update`
 Check this [For Nukkit Forks](https://github.com/IndianBartonka/OsTag/wiki#for-nukkit-forks)
 ### Debug
 If you enable debug in the console you will see more messages, they are for developers to easily determine the cause of the plugin not working for the user
+### Forms Debug
+If it is enabled, information about what a given player has done in forms is sent
 
 ## Ostag
 ### ScoreTag and NameTag
