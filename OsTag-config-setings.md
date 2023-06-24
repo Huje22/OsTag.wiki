@@ -8,6 +8,9 @@ Choose whether a player with the `ostag.admin` permission should receive informa
 ### AutoUpdate
 Download the latest version automatically if it possible <br/>
 You can update the plugin manually using `/ostag update`
+### CpsLimiter
+Clicks per second limit
+
 
 # Important notes
 
@@ -45,6 +48,9 @@ If you want players not to be able to type certain words this useful, but it con
 ### Cooldown
 If you want players to be able to type every certain number of seconds, this may be useful to you, but this is also an experimental feature
 
+## CpsLimiter
+`Cps.max` = max value of player cps <br/>
+`Cps.message` = cps limit reached message <br/>
 # Messages and informations
 Here you set everything you like
 
